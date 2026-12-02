@@ -7,6 +7,10 @@ PawVision AI is a deep learning project that detects and identifies different do
 
 The project focuses on detecting dogs, identifying their breeds, and displaying prediction results with bounding boxes, breed labels, and confidence scores through an interactive web application developed using Streamlit.
 
+🔗 **Live Application:** [PawVision AI](https://dogbreedsdetection.streamlit.app/)
+
+💻 **GitHub Repository:** [Dog Breeds Detection using YOLO11](https://github.com/Maneesha7777/Dog_Breeds_Detection_using-CNN-YOLO11-)
+
 ---
 
 ## 🎯 Project Objectives
@@ -89,7 +93,7 @@ Contains information about the project, its objectives, deep learning approach, 
 ## 📂 Project Structure
 
 ```text
-Dog_Breeds_Detection_using-CNN/
+Dog_Breeds_Detection_using-CNN-YOLO11-/
 │
 ├── Data/
 │   ├── dog_breeds_dataset_part1.zip
@@ -218,13 +222,13 @@ The actual evaluation results can be added here based on the training and valida
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Maneesha7777/Dog_Breeds_Detection_using-CNN.git
+git clone https://github.com/Maneesha7777/Dog_Breeds_Detection_using-CNN-YOLO11-.git
 ```
 
 ### 2. Navigate to the Project Folder
 
 ```bash
-cd Dog_Breeds_Detection_using-CNN
+cd Dog_Breeds_Detection_using-CNN-YOLO11-
 ```
 
 ### 3. Create a Virtual Environment
@@ -263,7 +267,9 @@ streamlit run app.py
 
 ## 🌐 Deployment
 
-The application can be deployed using Streamlit Community Cloud.
+The application is deployed using **Streamlit Community Cloud**.
+
+🔗 **Live Application:** https://dogbreedsdetection.streamlit.app/
 
 The deployment includes the Streamlit interface, trained YOLO11 model weights, and the dependencies required for image and video-based dog breed detection.
 
